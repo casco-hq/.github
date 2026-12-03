@@ -6,7 +6,7 @@
 
 # Casco
 
-Open-source security tooling and projects from [Casco](https://casco.com) — AI-native AppSec and continuous AI pentesting.
+Open-source security tooling and projects from [Casco](https://casco.com). AI-native AppSec and continuous AI pentesting.
 
 ## About
 
@@ -23,4 +23,4 @@ We build autonomous security testing and application security tooling. This orga
 ## Contributing & Security
 
 - Please read [CONTRIBUTING.md](../CONTRIBUTING.md) and our [Code of Conduct](../CODE_OF_CONDUCT.md) before opening a pull request.
-- Found a security issue? Do not open a public issue — follow [SECURITY.md](../SECURITY.md) to report it privately.
+- Found a security issue? Do not open a public issue; follow [SECURITY.md](../SECURITY.md) to report it privately.
